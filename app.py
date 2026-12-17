@@ -306,7 +306,7 @@ def login_screen():
             '<div id="login-form" class="login-title">Welcome to HireSight</div><div class="login-subtitle">Choose your workspace</div>',
             unsafe_allow_html=True,
         )
-        user_tab, admin_tab = st.tabs(["User", "Admin"])
+        admin_tab, user_tab = st.tabs(["Admin", "User"])
 
         with user_tab:
             user_mode = st.radio(
