@@ -1,0 +1,37 @@
+# Environment
+.env
+.env.local
+venv/
+.venv/
+env/
+face_env312/
+resume_screening.db
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Models
+ml/*.pkl
+
+# Uploads
+uploads/*
+!uploads/.gitkeep
+
+# IDE
+.vscode/
+.idea/
+.streamlit/secrets.toml
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
